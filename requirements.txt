@@ -1,0 +1,16 @@
+# 학습·추론 (Colab A100)
+torch>=2.11
+transformers>=5.17.0        # Qwen3.8-27B는 GitHub main 브랜치 버전 필요
+peft>=0.21.0
+accelerate>=1.15.0
+bitsandbytes>=0.46.1
+hf_transfer
+safetensors
+
+# 데이터·분석
+numpy
+pandas
+pillow
+scikit-learn>=1.7
+matplotlib
+tqdm

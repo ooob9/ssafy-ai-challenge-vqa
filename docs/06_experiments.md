@@ -1,8 +1,12 @@
-# 06. 실험 기록
+# 📈 06. 실험 기록
 
-전체 제출 기록: [`results/submissions.csv`](../results/submissions.csv)
+전체 제출 기록: [`results/submissions.csv`](../results/submissions.csv) (64건)
 
 ## 7단계로 Public 0.69 → 0.97825
+
+<img src="../assets/slides/02_overview.png" width="90%">
+
+<img src="../assets/charts/score_progression.png" width="100%">
 
 | 단계 | 한 일 | 대표 수치 |
 |---|---|---|
@@ -14,7 +18,7 @@
 | ⑥ 5-Fold 재검증 | 같은 fold로 재학습해 보완성 검증 | OOF 6,547 / 6,714 |
 | ⑦ 최종 혼합 | 기존 80% + 5-Fold 보완 블록 20% (T48) | **Public 0.97825** |
 
-그 뒤 T56(T48 + 저신뢰 358행 TTA)으로 Public 최고점 **0.97855**를 기록했습니다.
+이후 T56(T48 + 저신뢰 358행 TTA)으로 Public 최고점 **0.97855**를 기록했다.
 
 ## 제출 점수 변화
 
@@ -33,6 +37,7 @@
 | 09.27 | **T56** (Public 최고) | `submission_T56` | **0.97855** | 0.97765 |
 
 ## Public과 Private의 차이
+
 | 제출 | Public | Private | 차이 |
 |---|---|---|---|
 | `SUB_A_plus_VARCO_w10_ch15` | 0.97706 | **0.97914** | +0.21%p |
@@ -40,4 +45,5 @@
 | `SUB_Q4_Qheavy_ch39` | 0.97170 | 0.97825 | +0.66%p |
 | `submission_T56` | 0.97855 | 0.97765 | −0.09%p |
 
-테스트 데이터 절반은 약 3,357문항입니다. 0.1%p는 3~4문항 차이라서, Public 점수만으로는 상위 후보들의 우열을 가릴 수 없었습니다.
+- 테스트 데이터 절반은 약 3,357문항이다. 0.1%p는 3~4문항 차이에 불과했다.
+- 상위권 점수가 0.977~0.983에 몰려 있어서, Public 점수만으로는 후보들의 우열을 가릴 수 없었다.
