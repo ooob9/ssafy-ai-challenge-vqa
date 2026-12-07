@@ -1,0 +1,32 @@
+{
+  "reported_public_score": 0.97795,
+  "score_source": "User reported leaderboard result",
+  "weights": {
+    "old_gemma": 0.48,
+    "old_qwen": 0.32,
+    "new_gemma_mean5": 0.1,
+    "new_qwen_mean5": 0.1
+  },
+  "inputs": {
+    "old_gemma_probabilities.csv": {
+      "source_relative_path": "20260923_Gemma4_31B_LoRA_r16_P2_perm/hires/test_probs_final_hr.csv",
+      "sha256": "35bdbf478965c6b64acfb0992dcb60a365ffe9604bd0aa66e3c8b88cc651ba00"
+    },
+    "old_qwen_probabilities.csv": {
+      "source_relative_path": "q3_8_27b_v1/res_test/test_px1400000.csv",
+      "sha256": "b0d78d0cf77b8f4044473be92ef0212f316a5220adf4357add76b2bca6f4ccc9"
+    },
+    "new_gemma_mean5_probabilities.csv": {
+      "source_relative_path": "experiments/20260926_fold_test_candidates/gemma1120_mean5_probabilities.csv",
+      "sha256": "1cb161375d5f74a8f0982ddf094ed9edd66f193e118b07728d3e6a18817fec19"
+    },
+    "new_qwen_mean5_probabilities.csv": {
+      "source_relative_path": "experiments/20260926_fold_test_candidates/qwen1400000_mean5_probabilities.csv",
+      "sha256": "cb97fe20f5c5ded4cb46da615001c803c41357a43a4ff1f0b9eb3219167fbdc0"
+    },
+    "CHAMP80_GQ20_EXPLORATORY_submission.csv": {
+      "source_relative_path": "experiments/20260926_champion_conservative/CHAMP80_GQ20_EXPLORATORY_submission.csv",
+      "sha256": "d563dbffeeb84cf4555c8a03aff3570769990203d44759bb10cef2460e1894d1"
+    }
+  }
+}

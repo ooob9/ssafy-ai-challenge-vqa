@@ -1,0 +1,37 @@
+# 대회 데이터 (재배포 금지)
+data/
+train/
+test/
+dev/
+*.zip
+train.csv
+test.csv
+dev.csv
+sample_submission.csv
+
+# 모델 가중치 / 체크포인트
+*.safetensors
+*.bin
+*.pt
+*.pth
+ckpt*/
+adapter*/
+outputs/
+
+# 제출 파일, test 확률 (팀 내부용)
+submission*.csv
+*_submission.csv
+*probabilities*.csv
+test_prob*.csv
+probabilities/
+fold_probabilities/
+!results/submissions.csv
+
+# 비밀 정보
+.env
+*.key
+secrets*
+
+# 노트북/파이썬 부산물
+.ipynb_checkpoints/
+__pycache__/
